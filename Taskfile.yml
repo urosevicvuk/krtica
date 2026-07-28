@@ -42,12 +42,12 @@ tasks:
   run:server:
     desc: Run a local server with the example config
     cmds:
-      - go run ./cmd/krtica server -c config-examples/server.yaml
+      - go run ./cmd/krtica server -c docs/config-examples/server.yaml
 
   run:agent:
     desc: Run a local agent with the example config
     cmds:
-      - go run ./cmd/krtica agent -c config-examples/agent.yaml
+      - go run ./cmd/krtica agent -c docs/config-examples/agent.yaml
 
   clean:
     desc: Remove build artifacts
